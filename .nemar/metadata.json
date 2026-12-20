@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "NeuroTUMBCI2025: Motor imagery dataset from the neuroTUM 2024 Cybathlon BCI",
-  "description": "Mobile EEG motor imagery recordings from two pilots, one tetraplegic and one able-bodied, collected during development of the neuroTUM brain-computer interface for the 2024 Cybathlon BCI race. A 24-channel wireless Smarting mobi system sampled at 250 Hz recorded an arrow-cue paradigm with subject-specific sets of three mental tasks (rest, hand and/or foot motor imagery). The data are a BIDS re-release of the Zenodo source deposit, converted via MOABB.",
-  "methods_description": "EEG was recorded with a 24-channel wireless Smarting mobi (mBrainTrain) amplifier at 250 Hz using a 10-20 montage. Each trial comprised a 3 s fixation reset, a 1 s directional arrow cue, a 3 s blackscreen execution period of the cued mental task, and a further 3 s reset. Classes were rest, left hand, right hand and feet. No feedback was provided (offline mode).",
+  "description": "A mobile EEG motor imagery dataset recorded from two pilots, one tetraplegic and one able-bodied, during development of the neuroTUM brain-computer interface for the 2024 Cybathlon BCI race. Data were acquired with a 24-channel wireless Smarting mobi system at 250 Hz using an arrow-cue paradigm with subject-specific sets of three mental tasks (rest, hand and/or foot motor imagery). The recordings are provided in BIDS format with HED event annotations.",
+  "methods_description": "EEG was recorded with a 24-channel wireless Smarting mobi (mBrainTrain) amplifier at 250 Hz using a 10-20 montage. Each trial consisted of a 3 s fixation reset, a 1 s directional cue, a 3 s blackscreen motor imagery execution period, and a 3 s reset. Original XDF recordings were converted to BIDS BrainVision float32 format using MOABB.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -81,16 +81,18 @@
     "eeg"
   ],
   "sizes": [
-    "408 MB (20 files)"
+    "664 MB (36 files)"
   ],
   "formats": [
-    ".edf",
+    ".eeg",
     ".json",
     ".md",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".xdf",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "38c177c01f14c377224183a220ef6ca4241fc4d7db6d218a18864b6faac91a97"
+  "source_hash": "bb1610f18b257c6e4b0aec49b0cec0c53d67180e63a77c24447fb44de9a0c8bf"
 }
