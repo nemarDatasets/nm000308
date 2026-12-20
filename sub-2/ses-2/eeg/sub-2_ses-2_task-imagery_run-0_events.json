@@ -24,6 +24,7 @@
 	},
 	"Description": "Event annotations for imagery task (feet, left_hand, rest, right_hand).",
 	"StimulusPresentation": {
+		"SoftwareName": "Smarting EEG software / Lab Streaming Layer (PyLSL)",
 		"StimulusType": "visual arrow/circle cues",
 		"StimulusModalities": [
 			"visual"

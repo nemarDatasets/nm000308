@@ -146,3 +146,7 @@ Verbatim from the source:
 Source: Zenodo record 18087806 description (https://zenodo.org/records/18087806).
 
 Note: The source statement is incomplete (no committee named); defers to the primary publication for the full ethics record.
+
+## Version 1.1.0 (2026-12-20)
+
+Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (`.vhdr`/`.vmrk`/`.eeg`) format using MOABB develop (`11005f45`): Rebuilt all 8 sessions across both subjects from source XDF recordings in lossless float32 BrainVision format without EDF quantization or padding. Existing `sourcedata/` files and `participants.tsv` entries are preserved; prior v1.0.1 `*_scans.tsv` tables are archived under `sourcedata/scans-1.0.1/`.

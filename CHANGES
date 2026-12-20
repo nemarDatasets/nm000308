@@ -1,3 +1,8 @@
+1.1.0 2026-12-20
+  - Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (.vhdr/.vmrk/.eeg) format using MOABB develop (commit 11005f45): Rebuilt all 8 sessions across both subjects from source XDF recordings in lossless float32 BrainVision format without EDF quantization or padding.
+  - Archived prior v1.0.1 `*_scans.tsv` tables unchanged under `sourcedata/scans-1.0.1/`.
+  - Preserved `sourcedata/`, `Name`, `DatasetDOI`, `License`, `Authors`, `ReferencesAndLinks`, and existing `participants.tsv` entries.
+
 1.0.1 2026-10-17
   - sourcedata_provenance.json: corrected the subject label of 6 entries (the `subject` field held the session number instead of the participant: P1_S2..P1_S5 were filed under subjects 2-5, P2_S1 under 1 and P2_S3 under 3).
     P1_S2_data.xdf: 2 -> 1
